@@ -7,3 +7,7 @@ After installing WMPM, simply open your terminal (emulator) of choice and type
 wmpm
 ```
 That is quite literally it.
+
+## Compiling and testing
+Included in the source files is a `build.sh` script. You can simply run the script to build it.
+G++ is required for compiling.
